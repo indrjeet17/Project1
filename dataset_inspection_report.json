@@ -1,0 +1,143 @@
+[
+  {
+    "file": "imdb_database_20000_rows.csv",
+    "shape": [
+      20000,
+      14
+    ],
+    "columns": [
+      "Movie Name",
+      "Movie Date",
+      "Serie Name",
+      "Serie Date",
+      "Movie Type",
+      "Number of Votes",
+      "Movie Revenue (M$)",
+      "Score",
+      "Metascore",
+      "Time Duration (min)",
+      "Director",
+      "Actors",
+      "Restriction",
+      "Description"
+    ],
+    "numeric_columns": [
+      "Number of Votes",
+      "Movie Revenue (M$)",
+      "Score",
+      "Metascore",
+      "Time Duration (min)"
+    ],
+    "categorical_columns": [
+      "Movie Name",
+      "Movie Date",
+      "Serie Name",
+      "Serie Date",
+      "Movie Type",
+      "Director",
+      "Actors",
+      "Restriction",
+      "Description"
+    ]
+  },
+  {
+    "file": "final_modified_dataset.csv",
+    "shape": [
+      200000,
+      12
+    ],
+    "columns": [
+      "Post_ID",
+      "Post_Date",
+      "Platform",
+      "Hashtag",
+      "Content_Type",
+      "Region",
+      "Views",
+      "Likes",
+      "Shares",
+      "Comments",
+      "Engagement_Level",
+      "Engagement_Level_Noisy"
+    ],
+    "numeric_columns": [
+      "Views",
+      "Likes",
+      "Shares",
+      "Comments"
+    ],
+    "categorical_columns": [
+      "Post_ID",
+      "Post_Date",
+      "Platform",
+      "Hashtag",
+      "Content_Type",
+      "Region",
+      "Engagement_Level",
+      "Engagement_Level_Noisy"
+    ]
+  },
+  {
+    "file": "music.csv",
+    "shape": [
+      100000,
+      11
+    ],
+    "columns": [
+      "song_id",
+      "track_name",
+      "artist_name",
+      "genre",
+      "energy",
+      "tempo",
+      "danceability",
+      "valence",
+      "popularity",
+      "mood",
+      "activity"
+    ],
+    "numeric_columns": [
+      "song_id",
+      "energy",
+      "tempo",
+      "danceability",
+      "valence",
+      "popularity"
+    ],
+    "categorical_columns": [
+      "track_name",
+      "artist_name",
+      "genre",
+      "mood",
+      "activity"
+    ]
+  },
+  {
+    "file": "news_numeric_dataset.csv",
+    "shape": [
+      209527,
+      8
+    ],
+    "columns": [
+      "headline_length",
+      "description_length",
+      "headline_word_count",
+      "description_word_count",
+      "category_encoded",
+      "year",
+      "month",
+      "day"
+    ],
+    "numeric_columns": [
+      "headline_length",
+      "description_length",
+      "headline_word_count",
+      "description_word_count",
+      "category_encoded",
+      "year",
+      "month",
+      "day"
+    ],
+    "categorical_columns": []
+  }
+]
